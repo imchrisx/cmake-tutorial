@@ -3,7 +3,7 @@
 #include <iostream>
 #include <string>
 
-// TODO8: Include the MathFunctions header
+#include <MathFunctions.h>
 
 int main(int argc, char* argv[])
 {
@@ -15,9 +15,8 @@ int main(int argc, char* argv[])
   // convert input to double
   double const inputValue = std::stod(argv[1]);
 
-  // TODO9: Use the mathfunctions::sqrt function
   // calculate square root
-  double const outputValue = std::sqrt(inputValue);
+  double const outputValue = mathfunctions::sqrt(inputValue);
   std::cout << "The square root of " << inputValue << " is " << outputValue
             << std::endl;
 }
